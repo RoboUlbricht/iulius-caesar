@@ -1,0 +1,420 @@
+:root {
+  --bg: #faf8f3;
+  --surface: #f2eee5;
+  --surface-strong: #eae3d5;
+  --ink: #1f1d1a;
+  --ink-muted: #5c564e;
+  --ink-latin: #47423b;
+  --accent: #8b2635;
+  --border: #ddd5c5;
+  --max-width: 48rem;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: Georgia, "Palatino Linotype", "Book Antiqua", Palatino, serif;
+  font-size: 1.0625rem;
+  line-height: 1.72;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Pravidlá prepínania vrstiev cez triedy na body */
+body.hide-la .lang-la {
+  display: none;
+}
+
+body.hide-sk .lang-sk {
+  display: none;
+}
+
+body.hide-notes .notes-block {
+  display: none;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Horná lišta s minimálnym ovládaním */
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: rgba(250, 248, 243, 0.95);
+  backdrop-filter: blur(6px);
+  border-bottom: 1px solid var(--border);
+}
+
+.topbar-inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0.65rem 1.25rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.topbar-nav {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-size: 0.9rem;
+}
+
+.topbar-book {
+  color: var(--ink-muted);
+  font-weight: 600;
+}
+
+.layer-toggles {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-size: 0.85rem;
+}
+
+.toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.28rem 0.65rem;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: #fffdf9;
+  cursor: pointer;
+  user-select: none;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.toggle:hover:not(.is-disabled) {
+  border-color: var(--accent);
+}
+
+.toggle input {
+  accent-color: var(--accent);
+  margin: 0;
+  cursor: pointer;
+}
+
+.toggle.is-disabled {
+  opacity: 0.48;
+  cursor: not-allowed;
+  background: var(--surface);
+}
+
+.toggle.is-disabled input {
+  cursor: not-allowed;
+}
+
+/* Hlavný obsah */
+.container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 2.25rem 1.25rem 4rem;
+}
+
+.book-header {
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 1.75rem;
+}
+
+.work-kicker {
+  margin: 0 0 0.35rem;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-size: 0.82rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.book-header h1 {
+  margin: 0.2rem 0 0.4rem;
+  font-size: clamp(1.5rem, 3vw, 2.05rem);
+  line-height: 1.25;
+  font-weight: 700;
+}
+
+.book-header h1.lang-la {
+  font-size: clamp(1.15rem, 2.3vw, 1.45rem);
+  font-weight: 600;
+  color: var(--ink-latin);
+  border-left: none;
+  padding-left: 0;
+  letter-spacing: 0.02em;
+}
+
+.book-subtitle {
+  margin: 0.5rem 0 0;
+  color: var(--ink-muted);
+  font-size: 1rem;
+}
+
+.book-context {
+  background: var(--surface);
+  border-left: 3px solid var(--accent);
+  padding: 1rem 1.2rem;
+  border-radius: 0 6px 6px 0;
+  margin: 1.5rem 0 1.75rem;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-size: 0.94rem;
+  line-height: 1.62;
+}
+
+.book-context h2 {
+  margin: 0 0 0.4rem;
+  font-size: 0.92rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--accent);
+}
+
+.book-context p {
+  margin: 0.35rem 0 0;
+}
+
+.preamble {
+  margin-bottom: 2rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.preamble-label {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: var(--ink-muted);
+  margin: 0 0 0.75rem;
+}
+
+/* Rýchly skok na kapitoly */
+.chapter-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+  margin: 1.25rem 0 2.25rem;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-size: 0.78rem;
+}
+
+.chapter-nav a {
+  display: inline-block;
+  padding: 0.16rem 0.45rem;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  color: var(--ink-muted);
+  background: #fffdf9;
+}
+
+.chapter-nav a:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+  text-decoration: none;
+}
+
+/* Kapitoly */
+.chapter {
+  margin-bottom: 2.5rem;
+  padding-bottom: 2rem;
+  border-bottom: 1px solid var(--border);
+  scroll-margin-top: 4.5rem;
+}
+
+.chapter:last-of-type {
+  border-bottom: none;
+}
+
+.chapter-num {
+  margin: 0 0 0.7rem;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.chapter-num a {
+  color: inherit;
+}
+
+p.lang-la {
+  margin: 0 0 1rem;
+  padding-left: 0.95rem;
+  border-left: 3px solid var(--border);
+  color: var(--ink-latin);
+}
+
+p.lang-sk {
+  margin: 0 0 1rem;
+  color: var(--ink);
+}
+
+aside.notes-block {
+  margin-top: 1.15rem;
+  padding: 0.95rem 1.15rem;
+  background: var(--surface);
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-size: 0.92rem;
+  line-height: 1.6;
+}
+
+.notes-label {
+  font-size: 0.76rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: var(--accent);
+  margin-bottom: 0.45rem;
+}
+
+.notes-list {
+  margin: 0;
+  padding-left: 1.2rem;
+}
+
+.notes-list li {
+  margin-bottom: 0.45rem;
+}
+
+.notes-list li:last-child {
+  margin-bottom: 0;
+}
+
+/* Dolné stránkovanie medzi knihami */
+.book-pager {
+  margin-top: 2.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--border);
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-size: 0.92rem;
+}
+
+/* Úvodná stránka (index.html) */
+.book-list {
+  list-style: none;
+  margin: 1.75rem 0 0;
+  padding: 0;
+  display: grid;
+  gap: 0.85rem;
+}
+
+.book-card {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 1rem 1.2rem;
+  background: #fffdf9;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  transition: border-color 0.15s ease;
+}
+
+.book-card:hover {
+  border-color: var(--accent);
+}
+
+.book-card-title {
+  font-size: 1.12rem;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.book-card-meta {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-size: 0.85rem;
+  color: var(--ink-muted);
+  margin-top: 0.2rem;
+}
+
+.badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-size: 0.76rem;
+  font-weight: 600;
+}
+
+.badge {
+  padding: 0.18rem 0.5rem;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--ink-muted);
+}
+
+.badge.is-ready {
+  border-color: #c9b59d;
+  background: var(--surface-strong);
+  color: var(--accent);
+}
+
+.site-footer {
+  margin-top: 3rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--border);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-size: 0.84rem;
+  color: var(--ink-muted);
+}
+
+@media (max-width: 640px) {
+  .topbar-inner {
+    padding: 0.55rem 0.9rem;
+  }
+  .container {
+    padding: 1.5rem 0.9rem 3rem;
+  }
+  p.lang-la {
+    padding-left: 0.75rem;
+  }
+  aside.notes-block {
+    padding: 0.85rem 0.95rem;
+  }
+}
+
+@media print {
+  .topbar,
+  .chapter-nav,
+  .book-pager {
+    display: none;
+  }
+  body {
+    background: #ffffff;
+  }
+  .container {
+    max-width: none;
+    padding: 0;
+  }
+}

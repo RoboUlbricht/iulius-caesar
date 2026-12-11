@@ -1,0 +1,10 @@
+{
+  "name": "iulius-caesar",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Preklad a poznámkový aparát k dielam Gaia Iulia Caesara (statický generátor pre GitHub Pages)",
+  "scripts": {
+    "build": "node src/build-site.mjs"
+  }
+}
