@@ -1,0 +1,221 @@
+# Poznámky: Tretia kniha Zápiskov Gaia Iulia Caesara o vojne v Galii
+
+## Rýchly kontext knihy
+Tretia kniha zachytáva udalosti od konca roka 57 pred Kr. do leta 56 pred Kr., kedy po zdanlivom podmanení Galie prepukli nové povstania v Alpách a na atlantickom pobreží. Zatiaľ čo Caesar v zime a na jar rokoval v severnej Itálii (v Ravenne a na slávnej schôdzke v Lucce s Pompejom a Crassom o predĺžení svojho velenia – o čom v Zápiskoch mlčí), musel čeliť alpskému povstaniu proti legátovi Galbovi i širokej koalícii prímorských kmeňov pod vedením Venetov. V letnej kampani roku 56 pred Kr. rímske vojská úspešne viedli prvú veľkú námornú bitku na Atlantiku, podrobili si Akvitániu a tiahli proti Morinom a Menapiom.
+
+[1]
+- **do Itálie** (*in Italiam*) – V Caesarovej terminológii ide o Predalpskú Galiu (*Gallia Cisalpina*, dnešné severné Taliansko v Pádskej nížine), ktorá tvorila jadro jeho prokonzulárnej provincie. Caesar tam pravidelne zimoval, aby vykonával súdnu a správnu agendu a udržiaval kontakt s politickým dianím v Ríme.
+- **Servia Galbu** (*Ser. Galbam*) – Servius Sulpicius Galba, Caesarov legát (*legatus*), praetor v roku 54 pred Kr. a pradedo budúceho cisára Galbu (68 – 69 po Kr.); v roku 44 pred Kr. sa zapojil do sprisahania proti Caesarovi.
+- **dvanástou légiou** (*cum legione XII*) – *Legio XII* (neskôr známa ako *Fulminata*), ktorú Caesar naverboval v roku 58 pred Kr. v Predalpskej Galii. V predošlom roku (57 pred Kr.) utrpela v bitke pri Sabise proti Nerviom mimoriadne ťažké straty na mužstve i veliteľoch.
+- **Nantuatov, Veragrov a Sedunov** (*in Nantuates, Veragros Sedunosque*) – Alpské kmene obývajúce údolie hornej Rhôny (dnešný švajčiarsky kantón Valais): Nantuati sídlili pri ústí Rhôny do Ženevského jazera (okolie St-Maurice a Massongex), Veragri v strednej časti údolia okolo Martigny a Seduni ďalej na východ v okolí dnešného Sionu (*Sedunum*).
+- **Allobrogov** (*Allobrogum*) – Významný galský kmeň sídliaci medzi riekami Rhôna, Isère a Ženevským jazerom (dnešné Savojsko a Dauphiné), ktorý Rimania podmanili v rokoch 122 – 121 pred Kr. a začlenili do provincie Zaalpská Galia (*Gallia Narbonensis*).
+- **Ženevského jazera** (*lacu Lemanno*) – *Lacus Lemannus* – dnešné Ženevské jazero (*Lac Léman*) na rozhraní Švajčiarska a Francúzska.
+- **rieky Rhôny** (*flumine Rhodano*) – *Rhodanus* – dnešná Rhôna, prameniaca v švajčiarskych Alpách a pretekajúca cez Valais a Ženevské jazero do Stredozemného mora.
+- **cestu cez Alpy** (*iter per Alpes*) – Myslí sa prechod cez priesmyk Veľký svätý Bernard (*Summus Poeninus*, 2 469 m n. m.), najkratšia alpská trasa spájajúca Predalpskú Galiu (údolie Aosty) s údolím hornej Rhôny a ďalej so severnou Galiou.
+- **za vysoké mýto** (*magnisque cum portoriis*) – *Portoria* boli poplatky za prechod ciest, mostov a horských priesmykov (clo a mýto), ktoré miestne kmene vyberali od obchodníkov (*mercatores*) a ktoré tvorili podstatnú časť ich príjmov.
+- **dve kohorty** (*cohortes duas*) – Kohorta (*cohors*) bola základná taktická jednotka légie (1 légia = 10 kohort po cca 480 – 600 mužoch v plnom stave). Odlúčenie dvoch kohort pravdepodobne k Nantuatom (azda do oblasti dnešného Massongexu) citlivo oslabilo zvyšok Galbovho vojska.
+- **Octodurus** (*Octodurus*) – Dnešné Martigny v švajčiarskom kantóne Valais, strategický uzol pri ústí priesmyku Veľký svätý Bernard (neskôr rímske mesto *Forum Claudii Vallensium*).
+- **rieka** (*flumine*) – Dnešná rieka Dranse, ktorá sa pri Martigny vlieva do Rhôny a v antike rozdeľovala osadu na dve časti.
+- **prenechal Galom** (*Gallis [ad hiemandum] concessit*) – V latinskom origináli je výraz `[ad hiemandum]` („na prezimovanie“) v moderných edíciách vyčlenený do hranatých zátvoriek ako pravdepodobná pisárska glosa prebraná z predchádzajúcej vety (*hiemare*).
+- **valom a priekopou** (*vallo fossaque*) – Základný prvok rímskeho poľného opevnenia: z vykopanej priekopy (*fossa*) navŕšený hlinený val (*vallum*), na korune spravidla spevnený drevenou palisádou.
+
+[2]
+- **zimnom tábore** (*hibernorum*) – *Hiberna (castra)* predstavovali trvalejšie zimoviská, kde légie v mimobojovej sezóne (približne od novembra do marca) bývali v drevených či drnových prístreškoch a zásobovali sa z okolia.
+- **ani sama osebe nemala plný stav** (*neque eam plenissimam*) – Teoretický plný stav légie bol okolo 5 000 – 6 000 mužov, no XII. légia mala po ťažkých stratách v roku 57 pred Kr. (pozri poznámku v 3.1) zrejme len necelých 3 000 – 3 500 bojaschopných vojakov, navyše zoslabených o dve odvelené kohorty a zásobovacie hliadky.
+- **susednej provincii** (*finitimae provinciae*) – Rímska provincia Zaalpská Galia (*Gallia Transalpina* / *Narbonensis*), ktorej severná hranica sa dotýkala Ženevského jazera a bezprostredne susedila s alpským údolím hornej Rhôny. Miestne kmene správne pochopili rímsky strategický zámer na trvalé pripojenie priesmyku.
+
+[3]
+- **vojenskú radu** (*consilio*) – *Consilium* zvolával veliteľ v krízových situáciách; zúčastňovali sa na nej vojenskí tribúni (*tribuni militum*) a prední centúriovia (*primorum ordinum centuriones*). Hlasovanie malo poradný charakter, konečnú zodpovednosť niesol veliteľ.
+- **trén** (*impedimentis*) – *Impedimenta* označujú ťažkú batožinu a zásobovací oddiel légie (stany, ručné mlyny, ženijné náradie, zásoby, ťažné zvieratá a vozy). Ponechať trén napospas nepriateľovi bolo krajným opatrením na záchranu holej existencie vojska.
+
+[4]
+- **vrhacie oštepy** (*gaesaque*) – *Gaesum* bola ťažká celokovová alebo dlhým železným hrotom opatrená vrhacia kopija, typická pre keltských a alpských bojovníkov (podľa nej dostali názov aj alpskí žoldnieri *Gaesati*).
+- **v tom boli v nevýhode** (*sed hoc superari*) – Zaujímavý taktický paradox: kým v otvorenom poli Rím pravidelne víťazil vďaka striedaniu unavených oddielov čerstvými líniami, tu rovnaký princíp využili početne silnejšie alpské kmene proti rímskemu vojsku pripútanému na obranu celého obvodu tábora.
+
+[5]
+- **viac ako šesť hodín** (*amplius horis sex*) – Rímska hodina (*hora*) bola dvanástinou času medzi východom a západom slnka. V zimnom období v alpskom údolí bola kratšia ako dnešných 60 minút (cca 40 – 45 minút), takže boj trval nepretržite zhruba od rána až do neskorého popoludnia.
+- **Publius Sextius Baculus, prvý centúrio** (*P. Sextius Baculus, primi pili centurio*) – *Primus pilus* (prvý centúrio prvej kohorty) bol najvyšším a najskúsenejším profesionálnym poddôstojníkom v légii. Caesar ho vyzdvihuje trikrát: v 2. knihe (2.25) ako ťažko raneného v bitke proti Nerviom, tu v 3.5 a neskôr v 6. knihe (6.38) pri obrane tábora proti Sugambrom.
+- **Gaius Volusenus, vojenský tribún** (*C. Volusenus, tribunus militum*) – Gaius Volusenus Quadratus; ako jeden zo šiestich vojenských tribúnov légie patril k jej vyššiemu dôstojníckemu štábu (spravidla z jazdeckého alebo senátorského stavu). Caesar mu neskôr zveril námorný prieskum Británie (4.21) a velenie nad jazdectvom (8. kniha).
+- **zvolal centúriov** (*convocatis centurionibus*) – Na rozdiel od predošlej porady najvyšších dôstojníkov sa Galba obrátil priamo na centúriov (veliteľov stotín), ktorí zabezpečovali okamžitú disciplínu mužstva a presné načasovanie zosúladeného výpadu.
+
+[6]
+- **všetkými bránami** (*omnibus portis*) – Pravidelný rímsky tábor mal štyri brány: prednú (*porta praetoria*), zadnú (*porta decumana*) a dve bočné (*porta principalis dextra* a *sinistra*). Súčasný útok zo všetkých štyroch strán nečakane obkľúčil a rozvrátil útočníkov sústredených okolo hradieb.
+- **vyše 30 000 ľudí** (*hominum milibus amplius XXX*) – Údaj o vyše 30 000 útočníkoch a vyše 10 000 padlých (vyše tretina) je s najväčšou pravdepodobnosťou výrazne nadsadený (či už v Galbovom hlásení, alebo v Caesarovom texte). Úzke alpské údolia Sedunov a Veragrov by v zime takúto armádu sotva dokázali postaviť a uživiť; číslo slúži na zvýraznenie rímskej chrabrosti v kritickej situácii.
+- **pokúšať šťastenu** (*fortunam temptare*) – Motív *Fortuny* (Šťasteny) je v Zápiskoch častým nástrojom na ospravedlnenie strategického ústupu. Napriek víťazstvu v poli sa Galbova zimná misia skončila taktickým neúspechom – Rimanom sa kontrolu nad Veľkým svätým Bernardom podarilo trvalo zabezpečiť až za cisára Augusta okolo roku 15 pred Kr.
+- **nedostatku obilia** (*frumenti [commeatusque] inopia*) – Výraz `[commeatusque]` („a ostatných zásob“) je v edíciách latinského textu uzatvorený v hranatých zátvorkách ako pravdepodobná neskoršia glosa.
+- **podpáliť všetky budovy v tej osade** (*omnibus eius vici aedificiis incensis*) – Taktika spálenej zeme mala znemožniť miestnym obyvateľom využitie osady a zimných zásob po odchode légie späť k Allobrogom do provincie.
+
+[7]
+- **Galia je upokojená** (*pacatam Galliam ... [superatis Belgis, expulsis Germanis, victis in Alpibus Sedunis]*) – Na jeseň 57 pred Kr. dal rímsky senát na základe Caesarových hlásení vyhlásiť bezprecedentné 15-dňové ďakovné slávnosti (*supplicatio*) na znak podmanenia Galie. V latinskom texte je za slovami *existimaret* rozsiahla pasáž `[superatis Belgis, expulsis Germanis, victis in Alpibus Sedunis,]` („po porážke Belgov, vyhnaní Germánov a víťazstve nad Sedunmi v Alpách“), ktorú moderní editori považujú za neskoršiu zhrňujúcu glosu pisára a vyčleňujú ju do hranatých zátvoriek; slovenský preklad ju preto vynecháva.
+- **do Ilýrie** (*in Illyricum*) – *Illyricum* (pobrežie Dalmácie a časti dnešného Chorvátska a Slovinska) bolo spolu s Predalpskou a Zaalpskou Galiou treťou provinciou zverenou Caesarovi. Cestu podnikol v zime 57/56 pred Kr.; na spiatočnej ceste sa v apríli 56 pred Kr. v Ravenne a v Lucce dohodol s Crassom a Pompejom na obnove tzv. prvého triumvirátu.
+- **Mladý Publius Crassus** (*P. Crassus adulescens*) – Publius Licinius Crassus, mladší syn rímskeho politika a boháča Marca Licinia Crassa. Prívlastok *adulescens* („mladý“) ho odlišuje od otca. V roku 58 pred Kr. velil jazdectvu proti Ariovistovi a v roku 57 pred Kr. si so VII. légiou podrobil prímorské kmene severozápadnej Galie (2.34); v roku 53 pred Kr. padol spolu s otcom proti Partom pri Karrhách.
+- **siedmou légiou** (*cum legione VII.*) – Jedna z pôvodných Caesarových elitných légií (existujúcich pred rokom 58 pred Kr.), ktorá sa vyznamenala aj v ťažkých bojoch proti Nerviom v roku 57 pred Kr.
+- **Andov** (*in Andibus*) – *Andes* (aj *Andecavi*) – galský kmeň sídliaci na dolnom toku Loiry v okolí dnešného Angers (historické Anjou v západnom Francúzsku).
+- **pri samom Oceáne** (*proximus mare Oceanum*) – Slovom *Oceanus* Rimania označovali Atlantický oceán (na rozdiel od Stredozemného mora). Územie Andov síce neleží priamo na morskom brehu, no zasahovalo neďaleko k estuáru Loiry.
+- **prefektov a vojenských tribúnov** (*praefectos tribunosque militum*) – *Praefecti* boli dôstojníci jazdeckého stavu (*equites Romani*) veliaci pomocným oddielom, jazdectvu alebo ženistom. Práve ich príslušnosť k rímskemu jazdeckému stavu (porov. 3.10) použil Caesar ako dôvod na tvrdú vojenskú odvetu.
+- **Esuviom** (*in Esuvios*) – Galský kmeň sídliaci v dnešnej južnej Normandii (departement Orne v okolí Sées a Exmes).
+- **Koriosolitom** (*in Coriosolites*) – *Coriosolites* – armorický kmeň na severnom pobreží Bretónska v okolí dnešného mesta Corseul (departement Côtes-d'Armor).
+- **Venetom** (*in Venetos*) – *Veneti* – najmocnejší námorný kmeň Armoriky, usadený na juhozápadnom pobreží dnešného Bretónska v oblasti Morbihanského zálivu okolo Vannes (*Darioritum*). Netreba si ich zamieňať s adriatickými Venetmi v severovýchodnom Taliansku.
+
+[8]
+- **plavia do Británie** (*in Britanniam navigare consuerunt*) – Veneti kontrolovali výnosný diaľkový obchod medzi britským juhozápadom (najmä vývozom cínu z Cornwallu) a stredomorskou cestou cez rieku Loiru.
+- **za svojich poplatníkov** (*habent vectigales*) – *Vectigales* označuje obchodníkov a kmene platiace clo alebo mýto (*vectigal*) za preplavbu a využívanie prístavov, ktoré Veneti fakticky monopolizovali.
+- **ako už bývajú rozhodnutia Galov náhle a prekotné** (*ut sunt Gallorum subita et repentina consilia*) – Tradičný rímsky etnografický stereotyp zdôrazňujúci prchkosť a nestálosť Galov; v Zápiskoch slúži na podčiarknutie nevyhnutnosti rímskej nadvlády a rýchleho vojenského zásahu.
+- **v slobode ... otroctvo pod Rimanmi** (*in ea libertate ... Romanorum servitutem*) – Caesar otvorene stavia proti sebe pojmy *libertas* (kmeňová nezávislosť) a *servitus* (poddanstvo Rímu), čím síce autenticky pomenúva motiváciu povstalcov, no zároveň z rímskeho pohľadu zdôrazňuje ich neposlušnosť voči nastolenému poriadku.
+
+[9]
+- **rieke Loire** (*in flumine Ligeri*) – *Liger* – dnešná Loire, najdlhšia rieka Francúzska, vlievajúca sa do Biskajského zálivu pri Saint-Nazaire.
+- **vojnové lode** (*naves longas*) – *Naves longae* („dlhé lode“) boli úzke, rýchle veslové vojnové galéry s nízkym ponorom a bronzovým zobcom (*rostrum*) na taranovanie. Na ich stavbu Caesar zrejme využil aj lesné porasty a remeselníkov z oblasti dolnej Loiry.
+- **v provincii vycvičiť veslárov** (*remiges ex provincia institui*) – Z grécko-rímskych prístavov v Zaalpskej Galii (*Gallia Narbonensis*), predovšetkým z Massilie (Marseille) a Narba, ktorí však poznali len pokojnejšie Stredozemné more bez silného atlantického prílivu.
+- **o Caesarovom príchode** (*Caesaris adventu [certiores facti]*) – V origináli nasleduje za slovom *adventu* duplicitná väzba `[certiores facti]` („dozvediac sa“), ktorú editori vyčleňujú do hranatých zátvoriek ako nadbytočnú variantu; slovenský preklad ju neuvádza.
+- **akého ťažkého zločinu sa dopustili** (*quantum in se facinus admisissent ... [legatos, quod nomen ad omnes nationes sanctum inviolatumque semper fuisset, retentos ab se et in vincula coniectos,]*) – Rozsiahla vsuvka v latinskom origináli („že vyslanci, ktorých meno bolo u všetkých národov vždy sväté a nedotknuteľné, boli nimi zadržaní a uvrhnutí do okov“) je väčšinou filológov považovaná za neskoršiu interpoláciu (vloženú pod vplyvom kapitoly 3.16), keďže Silius a Velanius neboli diplomatickými vyslancami (*legati*), ale dôstojníkmi vyslanými rekvirovať obilie; slovenský preklad túto interpolovanú pasáž vynecháva.
+- **morskými zálivmi** (*aestuariis*) – *Aestuaria* sú prílivové zálivy, plytčiny a zaplavované pobrežné močiare typické pre bretónske pobrežie (najmä Morbihanský záliv), ktoré pri prílive odrezávali pevninské oppidá od súše a pri odlive bránili priplávaniu hlbších lodí.
+- **v uzavretom mori** (*in concluso mari*) – Myslí sa Stredozemné more, ktoré je v porovnaní s Atlantickým oceánom uzavreté a bez výrazných prílivovo-odlivových zmien.
+- **Osismov** (*Osismos*) – Kmeň na najzápadnejšom polostrove Bretónska (dnešný departement Finistère).
+- **Lexoviov** (*Lexovios*) – Kmeň sídliaci v dnešnej Normandii pri ústí Seiny (okolo Lisieux, ktoré nesie ich meno).
+- **Namnetov** (*Namnetes*) – Kmeň na dolnom toku a v ústí Loiry (okolo dnešného Nantes).
+- **Ambiliatov** (*Ambiliatos*) – Presná lokalizácia tohto kmeňa je v modernej historiografii sporná; najčastejšie sa kladú južne od dolnej Loiry (oblasť Vendée alebo južne od Nantes), pričom časť bádateľov uvažuje aj o textovom skomolení názvu kmeňa *Ambibarii* alebo belgických *Ambiani*.
+- **Morinov** (*Morinos*) – Silný belgický kmeň na pobreží Lamanšského prielivu v oblasti dnešného Calais a Boulogne-sur-Mer (severovýchodné Francúzsko).
+- **Diablintov** (*Diablintes*) – Podskupina kmeňa Aulerkov (*Aulerci Diablintes*) vo vnútrozemí západného Francúzska (okolie Jublains v departemente Mayenne).
+- **Menapiov** (*Menapios*) – Severný belgický kmeň obývajúci lesnaté a močaristé oblasti pri ústí Šeldy, Mázy a Rýna (dnešné západné Belgicko a južné Holandsko). Koalícia teda siahala pozdĺž celého atlantického a lamanšského pobrežia.
+- **pomocné oddiely z Británie** (*auxilia ex Britannia*) – Prvá zmienka v Zápiskoch o vojenskej podpore prichádzajúcej Galom z ostrova Británia; práve táto vojenská pomoc neskôr Caesarovi poskytla zámienku na jeho expedície do Británie v rokoch 55 a 54 pred Kr. (4.20).
+
+[10]
+- **bezprávne zadržanie rímskych jazdcov** (*iniuria retentorum equitum Romanorum*) – Caesar označuje zadržaných dôstojníkov podľa ich spoločenského postavenia ako rímskych jazdcov (*equites Romani*). Porušenie ich osobnej bezpečnosti prezentuje ako vážne bezprávie (*iniuria*), ktoré vyžaduje rímsku odvetu (na rozdiel od nepresnej glosy *legatos* v 3.9).
+- **vzbura po kapitulácii** (*rebellio facta post deditionem*) – Z hľadiska rímskeho práva sa armorické kmene v roku 57 pred Kr. formálne poddali P. Crassovi (*deditio*) a odovzdali rukojemníkov (*obsides*). Ich nový odpor teda Rím nepovažuje za rovnocennú vojnu dvoch štátov, ale za protizákonnú vzburu (*rebellio* a *defectio*) poddaných.
+- **vojsko rozdeliť a rozmiestniť na širšom území** (*partiendum sibi ac latius distribuendum exercitum*) – Kľúčové strategické rozhodnutie pre rok 56 pred Kr.: namiesto sústredenia celej armády v Bretónsku Caesar rozposlal jednotlivé zbory k Treverom a Belgom (Labienus), do Normandie (Sabinus) a do Akvitánie (Crassus), aby zabránil zjednoteniu galského povstania.
+
+[11]
+- **Tita Labiena** (*T. Labienum*) – Titus Labienus (asi 100 – 45 pred Kr.), Caesarov najdôležitejší a najschopnejší legát počas celej galskej vojny (v občianskej vojne neskôr prešiel na stranu Pompeiovcov). Jeho vyslanie na severovýchod malo zabrániť tomu, aby kým Caesar bojuje v Bretónsku, vypuklo nové povstanie v Belgickej Galii alebo cez Rýn vtrhli Germáni.
+- **k Treverom** (*in Treveros*) – **oblasť okolo dnešného Trieru (Nemecko), rieky Mosely a východného Belgicka** – mocný kmeň na pomedzí keltského a germánskeho sveta, známy predovšetkým početným a kvalitným jazdectvom.
+- **Rýn** (*flumini Rheno*) – **rieka Rýn** – tvorila tradičnú strategickú i kultúrnu hranicu medzi Galiou a Germániou.
+- **k Rémom** (*Remos*) – **oblasť Champagne okolo dnešného Remeša (Reims, Francúzsko)** – vplyvný belgický kmeň, ktorý od roku 57 pred Kr. vystupoval ako verný spojenec Ríma a hlavný sprostredkovateľ rímskeho vplyvu medzi ostatnými Belgami.
+- **s dvanástimi legionárskymi kohortami** (*cum cohortibus legionariis XII*) – taktický zbor zodpovedajúci sile niečo vyše jednej légie (štandardná légia sa delila na 10 kohort; 12 kohort teda tvorilo zhruba 4 500 až 6 000 ťažkoodencov).
+- **do Akvitánie** (*in Aquitaniam*) – **juhozápadné Francúzsko medzi riekou Garonnou a Pyrenejami** – jedna z troch hlavných častí Galie; Caesar vyslaním Crassa zabránil prípadnému spojeniu akvitánskych kmeňov s keltskou Galiou.
+- **Quinta Tituria Sabina** (*Q. Titurium Sabinum*) – Quintus Titurius Sabinus, skúsený Caesarov legát, ktorý sa vyznamenal už v bojoch proti Belgom v roku 57 pred Kr. (zahynul o dva roky neskôr v zime 54/53 pred Kr. pri povstaní Eburónov).
+- **proti Venellom** (*in Venellos*) – **polostrov Cotentin v dnešnej Normandii (departement Manche, Francúzsko)** – prímorský kmeň (v niektorých rukopisoch uvádzaný ako *Unelli*), ktorý viedol severonormandskú vetvu protirímskej koalície.
+- **Decima Bruta** (*D. Brutum*) – Decimus Iunius Brutus Albinus (asi 85 – 43 pred Kr.), mladý príslušník rímskej aristokracie (*adulescens*), ktorému Caesar zveril velenie nad loďstvom; neskôr patril k popredným účastníkom sprisahania a vraždy Caesara v roku 44 pred Kr.
+- **z územia Piktonov, Santonov** (*ex Pictonibus et Santonis*) – **Piktoni v oblasti Poitou (okolo dnešného Poitiers) a Santoni v oblasti Saintonge (okolo dnešného Saintes pri ústí Gironde, Francúzsko)** – pobrežné kmene južne od Loiry, ktoré v tomto konflikte zostali lojálne Rímu a poskytli mu lode i námorníkov proti Venetom.
+
+[12]
+- **Oppidá** (*oppidorum*) – v tomto prípade ide o špecifický typ opevnených prímorských sídel (*oppidum* = kmeňové hradisko) na bretónskom pobreží, budovaných na skalnatých výbežkoch a mysových polostrovoch, ktoré príliv pravidelne odrezával od pevniny.
+- **každých dvanásť hodín** (*horarum XII spatio*) – polodenný atlantický prílivový cyklus (v skutočnosti trvá približne 12 hodín a 25 minút). V latinskom origináli je pri číslovke *bis* („dvakrát“) v hranatých zátvorkách `[bis]` textologická seklúzia – moderní editori toto slovo vyraďujú ako neskoršiu pisársku glosu, ktorá sa snažila poznamenať, že príliv nastáva dvakrát denne, no v spojení s *horarum XII spatio* by dávala nezmyselný význam „dvakrát za dvanásť hodín“.
+- **násypom a hrádzami** (*aggere ac molibus*) – mimoriadne náročné rímske obliehacie inžinierstvo: vojaci v prílivovej zóne budovali súbežné kamenné a zemné hrádze (*moles*), ktorými odkláňali prílivovú vodu a medzi ktorými sypali pevný útočný násyp (*agger*) až do výšky mestských hradieb.
+- **otvorené more, mohutné prílivy** (*vasto atque aperto mari, magnis aestibus*) – Rimania boli zvyknutí na takmer bezprílivové Stredozemné more; na pobreží Bretónska však prílivová vlna dosahuje bežne 6 až 12 metrov a spolu s atlantickými búrkami robila plavbu rímskych veslíc krajne nebezpečnou.
+
+[13]
+- **kýly mali podstatne plochejšie** (*carinae aliquanto planiores*) – ploché dno umožňovalo venetským lodiam počas odlivu bezpečne dosadnúť na plytčinu či piesok bez prevrátenia, zatiaľ čo rímske vojnové galéry s hlbokým kýlom sa na plytčine ľahko poškodili.
+- **z dubového dreva** (*ex robore*) – masívna dubová konštrukcia robila venetské plachetnice mimoriadne odolnými proti nárazom vĺn i proti taranovaniu rímskymi loďami.
+- **vysoké jednu stopu** (*pedalibus in altitudinem*) – *1 rímska stopa* (*pes*) ≈ **0,296 m**; priečne palubné brvná mali teda hrúbku takmer **30 cm** a boli pripevnené železnými klincami hrubými ako palec (*digiti pollicis crassitudine*, zhruba 2 – 2,5 cm).
+- **kože a na tenko vypracovanú jemnú useň** (*pelles ... alutaeque tenuiter confectae*) – kožené plachty (slovo *aluta* označuje jemnú kožu vyčinenú kamencom) lepšie odolávali prudkému atlantickému vetru než bežné plátenné plachty. Caesarov dohad o prípadnej neznalosti ľanu je pravdepodobne nepresný, keďže ľan sa v Galii bežne pestoval; rozhodujúcim dôvodom bola práve mechanická odolnosť v búrkach.
+- **klounom** (*rostro*) – bronzový taran (*rostrum*) umiestnený na prove na úrovni vodorysky rímskych vojnových galér, ktorým Rimania v stredomorských bitkách bežne prerážali boky nepriateľských lodí.
+- **zachytiť hákmi** (*copulis continebantur*) – *copula* (abordačný hák na tyči alebo reťazi) slúžila na pritiahnutie nepriateľskej lode na boj muža proti mužovi; vysoké boky a kormy venetských lodí však takýto zásah sťažovali.
+- **keď sa zverili vetru** (*cum [saevire ventus coepisset et] se vento dedissent*) – v edícii originálu sa výraz `[saevire ventus coepisset et]` („keď začal zúriť vietor a“) nachádza v textologickej seklúzii ako pravdepodobná neskoršia pisárska vsuvka vysvetľujúca situáciu; preto ho slovenský preklad oprávnene vynecháva.
+
+[14]
+- **okolo 220 ich lodí** (*circiter CCXX naves eorum*) – hoci Caesar počty nepriateľov často zaokrúhľuje nahor, flotila vyše dvesto ťažkých plachetníc svedčí o ekonomickej a námornej prevahe Venetov. Presné dejisko bitky je v modernej historiografii predmetom diskusií (najčastejšie sa lokalizuje do zálivu Quiberon alebo k ústiu zálivu Morbihan v južnom Bretónsku).
+- **vojenskí tribúni a centúriovia** (*tribunis militum centurionibusque*) – rímskym lodiam nevelili špecializovaní námorní kapitáni, ale dôstojníci pozemných légií (vojenskí tribúni a velitelia stotín – centúriovia), keďže Rimania tradične vnímali námornú bitku ako pechotný boj na plávajúcich plošinách.
+- **vztýčili veže** (*turribus autem excitatis*) – rozoberateľné drevené bojové veže na palubách rímskych galér, ktoré v bežných bitkách poskytovali strelcom výškovú prevahu; vysoké zadné paluby (*puppes*) venetských lodí však prevyšovali aj tieto veže.
+- **kosáky nasadené a pripevnené na dlhých žrdiach** (*falces praeacutae insertae adfixaeque longuriis*) – obdoba obliehacích hradobných kosákov (*falces murales*), ktorými sa pri obliehaní vyťahovali kamene z múrov alebo strhávali obrancovia; toto improvizované technické riešenie nakoniec rozhodlo celú bitku.
+- **rahná k sťažňom** (*antemnas ad malos*) – preťatím sťažňových lán (výťahov držiacich priečne rahno s plachtou) sa ťažké rahno zrútilo na palubu, čím sa venetská plachetnica stala úplne neovládateľnou, keďže nemala veslárov.
+- **pred očami Caesara a celého vojska** (*in conspectu Caesaris atque omnis exercitus*) – dôležitý prvok Caesarovej prezentácie: boj pod priamym pohľadom vrchného veliteľa z pobrežných výšin (zrejme z výbežku polostrova Rhuys pri Saint-Gildas-de-Rhuys) burcoval u vojakov súťaživosť v statočnosti (*virtus*), keďže Caesar osobne sledoval a odmeňoval výnimočné činy.
+
+[15]
+- **po dve či tri naše** (*binae ac ternae naves*) – obratné rímske veslice zvierali znehybnenú venetskú loď naraz z viacerých strán, aby kompenzovali výškový rozdiel a umožnili vojakom nalodenie (*transcendere*).
+- **bezvetrie a pokoj** (*malacia ac tranquillitas*) – latinizované grécke slovo *malacia* (gr. *malakia* – zoslabnutie, pokoj na mori) označuje náhly pokles vetra pri pobreží (často pri zmene denného vánku), ktorý úplne ochromil ústup zvyšných plachetníc.
+- **od štvrtej hodiny až do západu slnka** (*ab hora fere IIII usque ad solis occasum*) – rímsky deň od východu po západ slnka sa delil na 12 hodín (*horae*), ktorých trvanie sa menilo podľa ročného obdobia. Keďže bitka prebehla na sklonku leta (pravdepodobne v auguste alebo septembri 56 pred Kr.), štvrtá hodina zodpovedá približne **9:00 – 10:00 hod.** a súboj teda trval zhruba **8 až 9 hodín**.
+
+[16]
+- **celý ich senát** (*omni senatu*) – v rímskej terminológii označuje *senatus* v galských obciach radu starších a najvplyvnejšiu kmeňovú aristokraciu; jej hromadná poprava znamenala fyzickú likvidáciu politickej a obchodnej elity Venetov.
+- **predal do otroctva** (*sub corona vendidit*) – doslova „predal pod vencom“ (*sub corona vendere*), tradičná rímska formulácia pre hromadný predaj vojnových zajatcov ako štátnej koristi: zajatcom sa na hlavu kládol veniec na znak toho, že predávajúci štát neposkytuje kupcovi záruku za ich pôvod či zdravotný stav.
+- **právo vyslancov** (*ius legatorum*) – posvätnosť a nedotknuteľnosť vyslancov patrila k najprísnejšie stráženým normám starovekého medzinárodného práva (*ius gentium*). Caesar týmto princípom ospravedlňuje mimoriadne tvrdý trest, hoci zadržiavaní Rimania (kap. 8–9) boli dôstojníci vyslaní po zásoby obilia, nie klasickí diplomati, a hlavným strategickým cieľom bolo zlomiť námornú moc a obchodnú nezávislosť Venetov.
+
+[17]
+- **Viridovix** (*Viridovix*) – vodca Venellov a vrchný veliteľ povstaleckých kmeňov v Normandii (keltské meno znamená zrejme „Veľký bojovník“ alebo „Silný v boji“).
+- **Aulerkovia Eburovikovia** (*Aulerci Eburovices*) – **oblasť dnešného Évreux v Normandii (departement Eure, Francúzsko)** – jedna z vetiev rozvetveného kmeňového zväzu Aulerkov; ich neskoršie stredisko nieslo meno *Mediolanum Aulercorum* (Évreux).
+- **zhromaždil vojsko** (*exercitum [magnasque copias] coegerat*) – v latinskom origináli sa slová `[magnasque copias]` („a veľké oddiely“) uvádzajú v seklúzii ako pravdepodobná nadbytočná pisárska vsuvka vysvetľujúca slovo *exercitum*, preto v slovenskom preklade chýbajú.
+- **skazených ľudí a zbojníkov** (*perditorum hominum latronumque*) – typická rímska politická rétorika: vykreslením časti povstalcov ako vyvrheľov bez zázemia a lupičov Caesar oslabuje politickú legitimitu protivníka a prezentuje rímske ťaženie ako ochranu poriadku a poľnohospodárskej práce.
+- **vo vzdialenosti dvoch rímskych míľ** (*duorum milium spatio*) – *1 rímska míľa* (*mille passuum*) ≈ **1,48 km**; nepriateľské tábory tak od seba delili približne **3 km**.
+- **v neprítomnosti toho, kto mal najvyššie velenie** (*eo absente qui summam imperii teneret*) – ako legát mal Sabinus iba delegovanú právomoc od Caesara, ktorý jediný disponoval plným prokonzulským velením (*imperium*). Caesar touto úvahou zdôrazňuje disciplínu a taktickú obozretnosť svojho podriadeného, ktorý bez vrchného veliteľa odmieta riskovať zbytočnú porážku.
+
+[18]
+- **ako pomocné oddiely** (*auxilii causa*) – rímske légie sprevádzali spojenecké a podrobené oddiely (*auxilia*), z ktorých Sabinus vybral jazykovo a miestne zorientovaného Gala na uskutočnenie dezinformačnej pasce.
+- **ľudia spravidla ochotne veria tomu, čo si želajú** (*fere libenter homines id quod volunt credunt*) – známa Caesarova sentenciozna poznámka o ľudskej psychológii, ktorou zároveň literárne podčiarkuje údajnú ľahkovernosť Galov oproti chladnokrvnému plánovaniu rímskeho legáta.
+- **raždie a prútie, ktorým chceli zasypať priekopy** (*sarmentis virgultisque ..., quibus fossas ... compleant*) – zväzky prútia a haluzia (fašiny) určené na rýchle zasypanie hlbokej obrannej priekopy (*fossa*) okolo rímskeho tábora. Tieto objemné bremená však útočníkom znemožnili rýchly presun a účinnú sebaobranu pri náhlom protiútoku.
+
+[19]
+- **asi jednu rímsku míľu** (*circiter passus mille*) – teda približne **1,48 km** dlhé pozvoľné stúpanie do svahu k vyvýšenému táboru (presná archeologická lokalizácia Sabinovho tábora v Normandii zostáva neistá; v odbornej literatúre sa hypoteticky spája napríklad s oblasťou Le Petit-Celland pri Avranches).
+- **dvoma bránami** (*duabus portis*) – typický rímsky poľný tábor mal štyri brány; náhly výpad (*eruptio*) z dvoch brán naraz (zvyčajne z čelnej *porta praetoria* a jednej z bočných *portae principales*) umožnil Rimanom rýchlo rozvinúť šík a zvrchu zraziť zadýchaného nepriateľa.
+- **nadšení a pohotoví púšťať sa do vojen** (*alacer ac promptus ... animus*) – tradičný etnický stereotyp (topos) antickej literatúry o keltskej povahe: prudká bojovnosť a nadšenie na začiatku ťaženia, no údajný nedostatok vytrvalosti pri nezdare – kontrastujúci s rímskou disciplínou a odolnosťou.
+
+[20]
+- **treťou časťou Galie** (*tertia pars Galliae*) – narážka na úvodnú geografickú klasifikáciu Galie v 1. knihe (*Gallia est omnis divisa in partes tres*, 1.1). V latinskom texte je táto veta poznačená rozsiahlejšou textologickou seklúziou (`[pars] ... [et regionum latitudine et multitudine hominum] ... [aestimanda]`), keďže moderní textológovia považujú vsuvku o veľkosti územia a počte obyvateľov Akvitánie za neskorší komentár prepisovača (Akvitánia bola v skutočnosti rozlohou aj populáciou podstatne menšia než keltská Galia). Slovenský preklad tieto neautentické časti neuvádza.
+- **Lucius Valerius Praeconinus** (*L. Valerius Praeconinus*) – rímsky legát, ktorý padol okolo roku **78 pred Kr.** počas bojov na juhozápadnej hranici Zaalpskej Galie v súvislosti so sertoriovskou vojnou v Hispánii.
+- **prokonzul Lucius Manlius** (*L. Manlius proconsul*) – správca provincie *Gallia Narbonensis* (okolo roku **78 pred Kr.**), ktorý pri ťažení proti akvitánskym spojencom rímskeho povstalca Sertoria (pod vedením Sertoriovho legáta Hirtuleia) utrpel ponižujúcu porážku a prišiel o zásobovací trén (*impedimenta*). Spomenutím týchto starších neúspechov Caesar nepriamo vyzdvihuje vojenský talent mladého P. Crassa, ktorý uspel tam, kde predtým zlyhali rímski velitelia.
+- **z Tolosy, Carcasona a Narbona** (*Tolosa et Carcasone et Narbone*) – **dnešné Toulouse, Carcassonne a Narbonne (južné Francúzsko)** – významné mestá rímskej provincie *Gallia Narbonensis* ležiace na hlavnej komunikačnej osi vedúcej z pobrežia Stredozemného mora do povodia Garonny a Akvitánie.
+- **menovite povolal** (*nominatim evocatis*) – *evocati* boli skúsení vyslúžilci alebo poprední muži spriaznených provinčných miest, ktorých veliteľ povolal do poľa osobne na základe ich vojenských schopností a povesti.
+- **na územie Sotiátov** (*in Sotiatium fines*) – **oblasť okolo dnešného mesta Sos (departement Lot-et-Garonne, juhozápadné Francúzsko)** – prvý významný akvitánsky kmeň, ktorému Crassus čelil pri postupe z Tolosy na západ južne od rieky Garonny.
+- **v kotline** (*in convalle*) – Sotiáti využili prepracovanú pascu kombinujúcu predstieraný ústup svojho silného jazdectva a následný prekvapivý útok skrytej pechoty na roztiahnutý rímsky pochodový prúd (*agmen*).
+
+[21]
+- **Sotiáti** (*Sotiates*) – **juhozápadné Francúzsko (oblasť na pomedzí departementov Lot-et-Garonne a Gers)** – významný akvitánsky kmeň usadený v povodí riek Gélise a Baïse južne od Garonny. Zmieňované predchádzajúce víťazstvá sa vzťahujú na porážku rímskeho legáta L. Valeria Praeconina a prokonzula L. Manlia počas sertoriovskej vojny v 70. rokoch pred Kr.
+- **Akvitánie** (*Aquitaniae*) – **juhozápadná Galia (medzi riekou Garonnou, Pyrenejami a Biskajským zálivom)** – jedna z troch hlavných oblastí Galie. Jej obyvatelia sa jazykovo i kultúrne odlišovali od keltských Galov v strednej Galii a boli blízki iberským a protobaskickým kmeňom za Pyrenejami.
+- **hlavného veliteľa** (*imperatore*) – titul označujúci Gaia Iulia Caesara ako vrchného veliteľa s najvyššou vojenskou právomocou (*imperium*), ktorý v tom čase osobne viedol námorné a pobrežné operácie proti Venétom v Armorike.
+- **celkom mladého veliteľa** (*adulescentulo duce*) – zdrobnenina zdôrazňuje mladosť Publia Licinia Crassa (nar. okolo 86/85 pred Kr., v r. 56 pred Kr. mal približne 29 – 30 rokov), syna triumvira Marca Licinia Crassa; na rímske pomery bol na samostatné velenie armádnemu zboru veľmi mladý.
+- **oppidum Sotiátov** (*oppidum Sotiatium*) – **Sos-en-Albret (departement Lot-et-Garonne, Francúzsko)** – opevnené kmeňové centrum na vyvýšenom ostrohu nad údolím rieky Gueyze, ktoré si zachovalo meno kmeňa (*Sotiates* → *Sos*), hoci v staršej literatúre sa diskutovalo aj o iných lokalitách v okolí.
+- **obliehacie prístrešky a veže** (*vineas turresque*) – *vineae* boli pojazdné drevené prístrešky s pevnou strechou krytou čerstvými kožami na ochranu ženistov pred strelami a zápalnými prostriedkami; *turres* boli poschodové drevené veže na kolesách, z ktorých rímski strelci z prevýšenia čistili hradby od obrancov.
+- **podkopy** (*cuniculis*) – podzemné štôlne vyhĺbené obrancami spod hradieb pod rímsky obliehací násyp (*agger*), aby ho podryli, spôsobili jeho prepadnutie alebo v ňom založili požiar a zničili drevené konštrukcie.
+- **medené bane a lomy** (*aerariae secturaeque*) – Akvitánia a predhorie Pyrenejí boli v antike známe ťažbou rúd (najmä medi a železa) i kameňa, vďaka čomu Akvitánci výborne ovládali banské techniky a pažené razenie štôlní. V rukopisnej tradícii sa vyskytuje aj variantné čítanie *aerariae structuraeque*; väčšina editorov však uprednostňuje *secturae* vo význame povrchových a podzemných lomov či šácht.
+
+[22]
+- **Adiatunnus** (*Adiatunnus*) – náčelník Sotiátov držiaci najvyššiu vojenskú a politickú moc (*summa imperii*); jeho historickosť potvrdzujú aj akvitánske mince razené s nápisom *REX ADIETVANVS*.
+- **soldúriovia** (*soldurii*) – akvitánsko-keltské označenie elitnej osobnej družiny „zasvätených“ bojovníkov (*devoti*). Šlo o inštitút prísnej osobnej vernosti, v rámci ktorej družiníci s vodcom zdieľali majetok a výsady za cenu prísahy, že ho v boji neopustia a jeho prípadnú násilnú smrť neprežijú (obdoba iberskej *devotio* a germánskeho *comitatus*).
+- **nenašiel sa ešte nikto ... odmietol smrť** (*neque adhuc hominum memoria ... mortem recusaret*) – v latinskom origináli nasleduje po *recusaret* prerušenie vetnej stavby (anakolút, naznačený v edícii pomlčkou `---`), keď sa Caesar po dlhom vysvetľujúcom exkurze o soldúrioch vracia k hlavnému deju frázou *cum his Adiatunnus...* („s týmito sa Adiatunnus...“).
+- **rovnaké podmienky kapitulácie** (*eadem deditionis condicione*) – rímska *deditio* znamenala bezpodmienečné odovzdanie zbraní a rukojemníkov výmenou za ušetrenie životov a slobody. Crassova zhovievavosť aj napriek porušeniu prímeria svedčí o snahe rýchlo ukončiť obliehanie pred príchodom posíl z okolia.
+
+[23]
+- **Vokátov a Tarusátov** (*Vocatium et Tarusatium*) – **juhozápadné Francúzsko (departementy Gironde a Landes)** – susedné akvitánske kmene: **Vokáti** (*Vocates*, neskôr známi aj ako *Vasates*) sídlili južne od Garonny v povodí rieky Ciron okolo dnešného Bazas, zatiaľ čo **Tarusáti** (*Tarusates*) obývali údolie stredného toku rieky Adour okolo Tartas alebo Aire-sur-l'Adour.
+- **Prednej Hispánie** (*citerioris Hispaniae*) – **Hispania Citerior (východné a severné Španielsko)** – rímska provincia zriadená roku 197 pred Kr., ktorej severná hranica na Pyrenejach bezprostredne susedila s Akvitániou.
+- **s veľkou vážnosťou a s veľkým množstvom mužov** (*magna cum auctoritate et magna [cum] hominum multitudine*) – v latinskom texte edícia označuje druhé `[cum]` hranatými zátvorkami (seklúzia) ako pravdepodobnú pisársku vsuvku podľa predchádzajúceho výrazu.
+- **Kvintom Sertoriom** (*Q. Sertorio*) – **Quintus Sertorius** (okolo 126 – 72 pred Kr.), rímsky politik a vojvodca z mariánskeho tábora, ktorý v rokoch 80 – 72 pred Kr. viedol v Hispánii úspešný protisenátny odboj proti Pompeiovi a Metellovi Piovi. Vycvičil hispánske a akvitánske oddiely v rímskom systéme budovania opevnených táborov, logistike a obkľučovacej taktike.
+- **vojnovej rade** (*consilium*) – poradný zbor rímskeho veliteľa tvorený legátmi, vojenskými tribúnmi a poprednými centuriónmi (*primi ordines*), s ktorým Crassus konzultoval rozhodnutie o okamžitom útoku, aby si zabezpečil jednotnú podporu dôstojníkov v riskantnej situácii.
+
+[24]
+- **dvojitého šíku** (*duplici acie*) – na rozdiel od bežného trojitého šíku (*triplex acies*) rozvinul Crassus vojsko iba do dvoch línií; pri obmedzenom počte 12 legionárskych kohort tak dokázal roztiahnuť bojový front na potrebnú šírku proti početnejšej presile.
+- **pomocné oddiely** (*auxiliis*) – zväčša spojenecké galské a ľahkoodené oddiely, ktorých spoľahlivosti Crassus v priamom strete nedôveroval, a preto ich umiestnil doprostred šíku, kde na ne dohliadali legionárske jednotky.
+- **v pochodovom prúde, obťažkaných osobnou batožinou** (*impeditos in agmine et sub sarcinis*) – legionár na pochode (*agmen*) niesol okrem výzbroje aj osobný vak (*sarcinae* – náradie, kuchynské náčinie a zásoby obilia na niekoľko dní) upevnený na vidlicovej palici s hmotnosťou okolo 20 – 30 kg; pri prepadnutí v pochodovom prúde vojaci nemohli rýchlo zaujať bojovú formáciu.
+
+[25]
+- **násyp** (*aggerem*) – pri útoku na opevnený tábor vojaci z nanesených drnov (*caespites*) a zeme rýchlo navršovali prístupovú plošinu cez priekopu, aby uľahčili prekonanie nepriateľského valu.
+- **zadnej brány** (*decumana porta*) – *porta decumana* bola v štandardnej rímskej táborovej architektúre zadná brána situovaná na strane odvrátenej od nepriateľa (oproti čelnej *porta praetoria*). Akvitánski velitelia vycvičení Sertoriom síce prevzali rímsky pôdorys tábora, ale jeho tylovú časť dôkladne neopevnili.
+
+[26]
+- **veliteľov jazdy** (*equitum praefectos*) – *praefecti equitum* boli dôstojníci veliaci oddielom spojeneckého jazdectva (v Caesarovej armáde prevažne Galom a Hispánom).
+- **kohorty, ktoré zostali na stráženie tábora** (*cohortibus quae praesidio castris relictae ... erant*) – oddiely ponechané v rímskom tábore ako strážna posádka neboli vyčerpané predchádzajúcim útokom (*intritae ab labore*), a mohli preto vykonať rýchly dlhší obchvat (*longiore itinere*) mimo dohľadu obrancov.
+- **50 000 mužov ... sotva štvrtina** (*milium L numero ... vix quarta parte*) – údaj o päťdesiattisícovej nepriateľskej armáde a zhruba 37 500 zabitých je potrebné vnímať ako výrazné nadsadenie počtov typické pre rímske víťazné hlásenia (tu prevzaté Caesarom z Crassovej správy).
+- **Kantabrov** (*Cantabris*) – **severná Hispánia (dnešná Kantábria a západné Baskicko)** – bojovný horský národ z pobrežia Biskajského zálivu, ktorý si udržiaval nezávislosť od Ríma až do konca augustejských kantabrijských vojen (29 – 19 pred Kr.).
+
+[27]
+- **Tarbellovia** (*Tarbelli*) – **juhozápadný cíp Francúzska** – kmeň v dolnom povodí rieky Adour až po pobrežie a západné Pyreneje okolo dnešného Dax (*Aquae Tarbellicae*, departement Landes).
+- **Bigerrióni** (*Bigerriones*) – **oblasť Bigorre (departement Hautes-Pyrénées)** – pyrenejský kmeň na hornom toku rieky Adour okolo dnešného Tarbes.
+- **Ptianiovia** (*Ptianii*) – akvitánsky kmeň, ktorého presná lokalizácia v modernej historiografii nie je ustálená; predpokladá sa jeho sídlo v západnom predhorí Pyrenejí (oblasť Béarn okolo Orthez).
+- **Elusáti** (*Elusates*) – **oblasť Armagnac (departement Gers)** – kmeň v povodí rieky Gélise s centrom v dnešnom Eauze (antická *Elusa*).
+- **Gáti** (*Gates*) – drobný akvitánsky kmeň s neistým presným vymedzením; zvyčajne sa kladie na ľavý breh Garonny pri ústí rieky Gers alebo do oblasti juhozápadne od Toulouse.
+- **Auskovia** (*Ausci*) – **Gaskonsko (departement Gers)** – jeden z najvplyvnejších kmeňov v srdci Akvitánie, usadený v povodí rieky Gers okolo dnešného Auch (*Elimberris* / *Augusta Auscorum*).
+- **Garumni** (*Garumni*) – **horné údolie rieky Garonny** – horský kmeň v pyrenejskej časti toku Garonny (pravdepodobne oblasť Comminges a Val d'Aran).
+- **Sibusáti** (*Sibusates*) – kmeň s neistou polohou v juhozápadnej Akvitánii; býva kladený k pobrežiu v okolí dnešného Saubusse alebo do údolia Soule (v niektorých rukopisoch sa meno vyskytuje aj v tvare *Sibyllates*).
+- **Kokosáti** (*Cocosates*) – **pobrežná oblasť Les Landes** – kmeň na západnom pobreží Akvitánie južne od zálivu Arcachon (okolie dnešného Castets a Morcenx).
+- **niekoľko najodľahlejších kmeňov** (*paucae ultimae nationes*) – menšie spoločenstvá v ťažko prístupných vysokých údoliach Pyrenejí, ktoré pred priamym zásahom Rimanov ochránila neskorá jeseň a blížiaca sa zima.
+
+[28]
+- **leto už takmer skončilo** (*prope exacta iam aestas*) – dej sa odohráva na konci leta alebo začiatkom jesene roku **56 pred Kr.** (približne v auguste alebo septembri).
+- **Menapiovia** (*Menapii*) – **pobrežie Severného mora, dolný tok Šeldy a Rýna (dnešné severné Belgicko a južné Holandsko)** – severogalský (belgický) kmeň, ktorý spolu so západnejšími Morinmi ovládal pobrežné močiare a lesy pozdĺž Lamanšského prielivu a Severného mora.
+- **súvislé lesy a močiare** (*continentesque silvas ac paludes*) – bažinatá a husto zalesnená krajina na nížinnom pobreží znemožňovala nasadenie legionárskych šíkov v otvorenom poli a umožňovala domácim kmeňom viesť úspešnú partizánsku vojnu zo zálohy.
+
+[29]
+- **vyrúbané drevo ukladal obrátené proti nepriateľovi** (*materiam ... conversam ad hostem conlocabat*) – pri presekávaní lesných priesekov rímski vojaci vytvárali na oboch bokoch pochodujúcej a pracujúcej kolóny záseky z vyťatých stromov a konárov obrátených korunami k nepriateľovi (obdoba poľnej prekážky *abatis*), ktoré slúžili namiesto obranného valu proti nečakaným prepadom.
+- **konca trénu** (*extrema impedimenta*) – zadná časť pochodového nákladu (*impedimenta*) ustupujúcich kmeňov zahŕňajúca vozy, domáce potreby a zásoby.
+- **v kožených stanoch** (*sub pellibus*) – doslova „pod kožami“; rímsky poľný stan (*tentorium* / *papilio*) pre osemčlenný oddiel (*contubernium*) bol ušitý z teľacích alebo kozích koží, ktoré pri vytrvalých jesenných dažďoch a na premočenej pôde nechránili mužstvo pred chladom a vlhkosťou.
+- **po spustošení všetkých ich polí** (*vastatis omnibus eorum agris*) – Caesarova kampaň proti Morinom a Menapiom sa pre počasie skončila bez ich kapitulácie; plienenie polí a vypaľovanie usadlostí malo nepriateľov hospodársky oslabiť pred zimou a navonok zmierniť dojem predčasného ústupu.
+- **Aulerkov** (*Aulercis*) – **severozápadná Galia (medzi dolnou Seinou a Loirou)** – zoskupenie viacerých príbuzných keltských kmeňov v dnešnej Normandii a Maine (*Aulerci Eburovices* okolo Évreux, *Aulerci Cenomani* okolo Le Mans, *Aulerci Diablintes* okolo Jublains); v kontexte pobrežných operácií ide predovšetkým o *Aulerci Eburovices*, bezprostredných susedov Lexoviov.
+- **zimných táborov** (*hibernis*) – *castra hiberna* boli trvalejšie opevnené tábory s drevenými a hlinenými barakmi namiesto kožených stanov, kde légie prezimovali (zima 56/55 pred Kr.) na území nedávno porazených kmeňov, aby ich držali pod dohľadom a zásobovali sa z miestnych zdrojov.
