@@ -114,5 +114,6 @@ Pre maximálnu jednotnosť naprieč celou knihou dôsledne používaj tieto tvar
 
 - Odpovedaj **VÝHRADNE slovenským prekladom** v presne požadovanom formáte.
 - Pri preklade nadpisu/úvodu zachovaj úvodný riadok s `# ...` a prípadné ďalšie odseky úvodu oddelené prázdnym riadkom.
+- **Jednotný názov knihy v nadpise `# ...`:** Hlavný titul knihy prekladaj dôsledne v ustálenom tvare `# Zápisky Gaia Iulia Caesara o vojne v Galii – <radová číslovka s malým písmenom> kniha` (napr. *prvá kniha*, *druhá kniha*, …, *ôsma kniha*; nepoužívaj variant *„o galskej vojne“*, nemeň slovosled a nepíš číslovku veľkým písmenom). Pri prípadných ďalších Caesarových dielach (napr. *De bello civili*) dodržiavaj rovnaký vzor: `# Zápisky Gaia Iulia Caesara o občianskej vojne – <radová číslovka s malým písmenom> kniha`.
 - Pri preklade kapitoly zachovaj na prvom riadku značku `[N]` a hneď na ďalšom riadku uvedť jej slovenský preklad (bez prázdneho riadku medzi `[N]` a textom).
 - **Nepripájaj** žiadne poznámky pod čiarou, vysvetlivky prekladateľa, úvodné ani záverečné komentáre a text neobaľuj do kódového bloku (```` ``` ````).
