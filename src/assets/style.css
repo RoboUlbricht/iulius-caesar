@@ -335,6 +335,68 @@ aside.notes-block {
   line-height: 1.2;
 }
 
+.hero-actions {
+  margin: 1rem 0 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-size: 0.92rem;
+}
+
+.hero-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.42rem 0.9rem;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: #fffdf9;
+  color: var(--accent);
+  font-weight: 600;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.hero-link:hover {
+  border-color: var(--accent);
+  background: var(--surface);
+  text-decoration: none;
+}
+
+/* Textová stránka predhovoru */
+.essay {
+  font-size: 1.04rem;
+}
+
+.essay h2 {
+  margin: 2rem 0 0.65rem;
+  font-size: 1.32rem;
+  line-height: 1.3;
+  color: var(--accent);
+}
+
+.essay h2:first-child {
+  margin-top: 0;
+}
+
+.essay p {
+  margin: 0 0 1rem;
+}
+
+.essay ul {
+  margin: 0.4rem 0 1.2rem;
+  padding-left: 1.35rem;
+}
+
+.essay li {
+  margin-bottom: 0.55rem;
+}
+
+.essay code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.9em;
+  background: var(--surface);
+  padding: 0.08rem 0.32rem;
+  border-radius: 4px;
+}
+
 .index-portrait {
   margin: 0;
 }

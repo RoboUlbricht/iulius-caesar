@@ -453,6 +453,20 @@ ${itemsHtml}
   });
 }
 
+function buildForewordHtml(works, predhovorTemplate) {
+  let firstBookLink = '<span></span>';
+  if (works.length > 0 && works[0].books.length > 0) {
+    const firstWork = works[0];
+    const firstBook = firstWork.books[0];
+    const roman = toRomanLabel(firstBook.id);
+    firstBookLink = `<a href="${escapeHtml(firstWork.dir)}/${escapeHtml(firstBook.id)}.html">Začať čítať: Kniha ${escapeHtml(roman)}. →</a>`;
+  }
+
+  return renderTemplate(predhovorTemplate, {
+    FIRST_BOOK_LINK: firstBookLink,
+  });
+}
+
 function discoverWorks({ includePilot, onlyTranslated }) {
   if (!fs.existsSync(BOOKS_DIR)) {
     throw new Error(`Chýba adresár s knihami: ${BOOKS_DIR}`);
@@ -525,12 +539,14 @@ function main() {
   const works = discoverWorks(options);
   const indexTemplate = loadTemplate('index.html');
   const bookTemplate = loadTemplate('book.html');
+  const predhovorTemplate = loadTemplate('predhovor.html');
 
   fs.mkdirSync(DOCS_DIR, { recursive: true });
   fs.writeFileSync(path.join(DOCS_DIR, '.nojekyll'), '', 'utf8');
 
   const copiedAssets = copyStaticAssets(ASSETS_DIR, path.join(DOCS_DIR, 'assets'));
   fs.writeFileSync(path.join(DOCS_DIR, 'index.html'), buildIndexHtml(works, indexTemplate), 'utf8');
+  fs.writeFileSync(path.join(DOCS_DIR, 'predhovor.html'), buildForewordHtml(works, predhovorTemplate), 'utf8');
 
   if (!options.includePilot) {
     const stalePilotDir = path.join(DOCS_DIR, 'pilot');

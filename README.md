@@ -22,10 +22,11 @@ iulius-caesar/
 │   │   ├── caesar.png         # Perokresba Caesara pre úvodnú stránku
 │   │   ├── reader.js          # Prepínač vrstiev (LA / SK / Poznámky)
 │   │   ├── style.css          # Štýly statického webu
-│   │   └── templates/         # HTML šablóny (index.html, book.html)
+│   │   └── templates/         # HTML šablóny (index.html, predhovor.html, book.html)
 │   └── build-site.mjs         # Generátor statickej HTML stránky do docs/ (bez závislostí)
 ├── docs/                      # Vygenerovaný statický web pre GitHub Pages
 │   ├── index.html
+│   ├── predhovor.html         # Predhovor k vydaniu a motivácia projektu
 │   ├── assets/                # Skopírované statické podklady (style.css, reader.js, caesar.png)
 │   └── <dielo>/<N>.html
 ├── .agents/skills/            # Pracovné postupy (normalizácia, preklad, poznámky)
