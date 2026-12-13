@@ -319,6 +319,43 @@ aside.notes-block {
 }
 
 /* Úvodná stránka (index.html) */
+.index-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 170px;
+  gap: 2rem;
+  align-items: center;
+  padding-bottom: 1.75rem;
+  margin-bottom: 2rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.index-hero h1 {
+  margin: 0.2rem 0 0.5rem;
+  font-size: clamp(1.75rem, 3.6vw, 2.35rem);
+  line-height: 1.2;
+}
+
+.index-portrait {
+  margin: 0;
+}
+
+.index-portrait img {
+  display: block;
+  width: 100%;
+  height: auto;
+  mix-blend-mode: multiply;
+}
+
+.work-section {
+  margin-top: 2rem;
+}
+
+.work-section h2 {
+  margin: 0 0 0.35rem;
+  font-size: clamp(1.3rem, 2.6vw, 1.65rem);
+  line-height: 1.3;
+}
+
 .book-list {
   list-style: none;
   margin: 1.75rem 0 0;
@@ -401,6 +438,14 @@ aside.notes-block {
   }
   aside.notes-block {
     padding: 0.85rem 0.95rem;
+  }
+  .index-hero {
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+  }
+  .index-portrait {
+    max-width: 145px;
+    margin: 0 auto;
   }
 }
 

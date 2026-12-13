@@ -18,10 +18,15 @@ iulius-caesar/
 │   │   └── pozn-<N>.txt       # Podrobné poznámky ku kapitolám
 │   └── pilot/                 # Skúšobné pilotné texty na ladenie postupov
 ├── src/
+│   ├── assets/                # Šablóny a statické podklady pre generátor
+│   │   ├── caesar.png         # Perokresba Caesara pre úvodnú stránku
+│   │   ├── reader.js          # Prepínač vrstiev (LA / SK / Poznámky)
+│   │   ├── style.css          # Štýly statického webu
+│   │   └── templates/         # HTML šablóny (index.html, book.html)
 │   └── build-site.mjs         # Generátor statickej HTML stránky do docs/ (bez závislostí)
 ├── docs/                      # Vygenerovaný statický web pre GitHub Pages
 │   ├── index.html
-│   ├── assets/style.css
+│   ├── assets/                # Skopírované statické podklady (style.css, reader.js, caesar.png)
 │   └── <dielo>/<N>.html
 ├── .agents/skills/            # Pracovné postupy (normalizácia, preklad, poznámky)
 ├── .env.example               # Vzor konfigurácie pre Gemini Batch API

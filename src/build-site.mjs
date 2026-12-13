@@ -8,6 +8,8 @@ const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 const PROJECT_ROOT = path.resolve(__dirname, '..');
 const BOOKS_DIR = path.join(PROJECT_ROOT, 'books');
+const ASSETS_DIR = path.join(__dirname, 'assets');
+const TEMPLATES_DIR = path.join(ASSETS_DIR, 'templates');
 const DOCS_DIR = path.join(PROJECT_ROOT, 'docs');
 
 const CHAPTER_MARKER_RE = /^\s*(\[(?:\d+|pr\.|praef\.)\])\s*(.*)$/i;
@@ -73,6 +75,44 @@ function renderInlineMarkdown(raw) {
   const withItalic = withBold.replace(/\*([^*]+)\*/g, '<em>$1</em>');
 
   return withItalic.replace(/\u0000CODE(\d+)\u0000/g, (_, idx) => codeTokens[Number(idx)]);
+}
+
+function loadTemplate(filename) {
+  const filePath = path.join(TEMPLATES_DIR, filename);
+  return fs.readFileSync(filePath, 'utf8');
+}
+
+/**
+ * Nahradí {{KEY}} v HTML šablóne pomocou callbacku (bez špeciálnych významov znaku `$`).
+ * @param {string} template
+ * @param {Record<string, string>} vars
+ * @returns {string}
+ */
+function renderTemplate(template, vars) {
+  return template.replace(/\{\{([A-Z0-9_]+)\}\}/g, (_, key) => {
+    if (!Object.prototype.hasOwnProperty.call(vars, key)) {
+      throw new Error(`Chýbajúci kľúč v HTML šablóne: ${key}`);
+    }
+    return String(vars[key]);
+  });
+}
+
+function copyStaticAssets(srcDir, destDir) {
+  if (!fs.existsSync(srcDir)) {
+    throw new Error(`Chýba adresár statických podkladov: ${srcDir}`);
+  }
+  fs.mkdirSync(destDir, { recursive: true });
+
+  const entries = fs.readdirSync(srcDir, { withFileTypes: true });
+  const copied = [];
+  for (const entry of entries) {
+    if (entry.isDirectory() || entry.name === 'templates') continue;
+    const srcFile = path.join(srcDir, entry.name);
+    const destFile = path.join(destDir, entry.name);
+    fs.copyFileSync(srcFile, destFile);
+    copied.push(entry.name);
+  }
+  return copied;
 }
 
 function groupIntoParagraphs(lines) {
@@ -240,469 +280,15 @@ function toRomanLabel(id) {
   return id.toUpperCase();
 }
 
-function buildStylesheet() {
-  return `:root {
-  --bg: #faf8f3;
-  --surface: #f2eee5;
-  --surface-strong: #eae3d5;
-  --ink: #1f1d1a;
-  --ink-muted: #5c564e;
-  --ink-latin: #47423b;
-  --accent: #8b2635;
-  --border: #ddd5c5;
-  --max-width: 48rem;
+function buildToggleVars(enabled, unavailableTitle) {
+  return {
+    cls: enabled ? '' : ' is-disabled',
+    titleAttr: enabled ? '' : ` title="${escapeHtml(unavailableTitle)}"`,
+    inputAttr: enabled ? ' checked' : ' disabled',
+  };
 }
 
-*,
-*::before,
-*::after {
-  box-sizing: border-box;
-}
-
-html {
-  scroll-behavior: smooth;
-}
-
-body {
-  margin: 0;
-  background: var(--bg);
-  color: var(--ink);
-  font-family: Georgia, "Palatino Linotype", "Book Antiqua", Palatino, serif;
-  font-size: 1.0625rem;
-  line-height: 1.72;
-  -webkit-font-smoothing: antialiased;
-}
-
-/* Pravidlá prepínania vrstiev cez triedy na body */
-body.hide-la .lang-la {
-  display: none;
-}
-
-body.hide-sk .lang-sk {
-  display: none;
-}
-
-body.hide-notes .notes-block {
-  display: none;
-}
-
-a {
-  color: var(--accent);
-  text-decoration: none;
-}
-
-a:hover {
-  text-decoration: underline;
-}
-
-/* Horná lišta s minimálnym ovládaním */
-.topbar {
-  position: sticky;
-  top: 0;
-  z-index: 20;
-  background: rgba(250, 248, 243, 0.95);
-  backdrop-filter: blur(6px);
-  border-bottom: 1px solid var(--border);
-}
-
-.topbar-inner {
-  max-width: var(--max-width);
-  margin: 0 auto;
-  padding: 0.65rem 1.25rem;
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 0.75rem;
-}
-
-.topbar-nav {
-  display: flex;
-  align-items: center;
-  gap: 0.75rem;
-  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-  font-size: 0.9rem;
-}
-
-.topbar-book {
-  color: var(--ink-muted);
-  font-weight: 600;
-}
-
-.layer-toggles {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0.5rem;
-  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-  font-size: 0.85rem;
-}
-
-.toggle {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.4rem;
-  padding: 0.28rem 0.65rem;
-  border: 1px solid var(--border);
-  border-radius: 999px;
-  background: #fffdf9;
-  cursor: pointer;
-  user-select: none;
-  transition: border-color 0.15s ease, background-color 0.15s ease;
-}
-
-.toggle:hover:not(.is-disabled) {
-  border-color: var(--accent);
-}
-
-.toggle input {
-  accent-color: var(--accent);
-  margin: 0;
-  cursor: pointer;
-}
-
-.toggle.is-disabled {
-  opacity: 0.48;
-  cursor: not-allowed;
-  background: var(--surface);
-}
-
-.toggle.is-disabled input {
-  cursor: not-allowed;
-}
-
-/* Hlavný obsah */
-.container {
-  max-width: var(--max-width);
-  margin: 0 auto;
-  padding: 2.25rem 1.25rem 4rem;
-}
-
-.book-header {
-  padding-bottom: 1.5rem;
-  border-bottom: 1px solid var(--border);
-  margin-bottom: 1.75rem;
-}
-
-.work-kicker {
-  margin: 0 0 0.35rem;
-  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-  font-size: 0.82rem;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--accent);
-  font-weight: 600;
-}
-
-.book-header h1 {
-  margin: 0.2rem 0 0.4rem;
-  font-size: clamp(1.5rem, 3vw, 2.05rem);
-  line-height: 1.25;
-  font-weight: 700;
-}
-
-.book-header h1.lang-la {
-  font-size: clamp(1.15rem, 2.3vw, 1.45rem);
-  font-weight: 600;
-  color: var(--ink-latin);
-  border-left: none;
-  padding-left: 0;
-  letter-spacing: 0.02em;
-}
-
-.book-subtitle {
-  margin: 0.5rem 0 0;
-  color: var(--ink-muted);
-  font-size: 1rem;
-}
-
-.book-context {
-  background: var(--surface);
-  border-left: 3px solid var(--accent);
-  padding: 1rem 1.2rem;
-  border-radius: 0 6px 6px 0;
-  margin: 1.5rem 0 1.75rem;
-  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-  font-size: 0.94rem;
-  line-height: 1.62;
-}
-
-.book-context h2 {
-  margin: 0 0 0.4rem;
-  font-size: 0.92rem;
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
-  color: var(--accent);
-}
-
-.book-context p {
-  margin: 0.35rem 0 0;
-}
-
-.preamble {
-  margin-bottom: 2rem;
-  padding-bottom: 1.5rem;
-  border-bottom: 1px solid var(--border);
-}
-
-.preamble-label {
-  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-  font-size: 0.78rem;
-  text-transform: uppercase;
-  letter-spacing: 0.07em;
-  color: var(--ink-muted);
-  margin: 0 0 0.75rem;
-}
-
-/* Rýchly skok na kapitoly */
-.chapter-nav {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.3rem;
-  margin: 1.25rem 0 2.25rem;
-  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-  font-size: 0.78rem;
-}
-
-.chapter-nav a {
-  display: inline-block;
-  padding: 0.16rem 0.45rem;
-  border: 1px solid var(--border);
-  border-radius: 4px;
-  color: var(--ink-muted);
-  background: #fffdf9;
-}
-
-.chapter-nav a:hover {
-  border-color: var(--accent);
-  color: var(--accent);
-  text-decoration: none;
-}
-
-/* Kapitoly */
-.chapter {
-  margin-bottom: 2.5rem;
-  padding-bottom: 2rem;
-  border-bottom: 1px solid var(--border);
-  scroll-margin-top: 4.5rem;
-}
-
-.chapter:last-of-type {
-  border-bottom: none;
-}
-
-.chapter-num {
-  margin: 0 0 0.7rem;
-  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-  font-size: 0.95rem;
-  font-weight: 700;
-  color: var(--accent);
-}
-
-.chapter-num a {
-  color: inherit;
-}
-
-p.lang-la {
-  margin: 0 0 1rem;
-  padding-left: 0.95rem;
-  border-left: 3px solid var(--border);
-  color: var(--ink-latin);
-}
-
-p.lang-sk {
-  margin: 0 0 1rem;
-  color: var(--ink);
-}
-
-aside.notes-block {
-  margin-top: 1.15rem;
-  padding: 0.95rem 1.15rem;
-  background: var(--surface);
-  border-radius: 6px;
-  border: 1px solid var(--border);
-  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-  font-size: 0.92rem;
-  line-height: 1.6;
-}
-
-.notes-label {
-  font-size: 0.76rem;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.07em;
-  color: var(--accent);
-  margin-bottom: 0.45rem;
-}
-
-.notes-list {
-  margin: 0;
-  padding-left: 1.2rem;
-}
-
-.notes-list li {
-  margin-bottom: 0.45rem;
-}
-
-.notes-list li:last-child {
-  margin-bottom: 0;
-}
-
-/* Dolné stránkovanie medzi knihami */
-.book-pager {
-  margin-top: 2.5rem;
-  padding-top: 1.25rem;
-  border-top: 1px solid var(--border);
-  display: flex;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: 0.75rem;
-  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-  font-size: 0.92rem;
-}
-
-/* Úvodná stránka (index.html) */
-.book-list {
-  list-style: none;
-  margin: 1.75rem 0 0;
-  padding: 0;
-  display: grid;
-  gap: 0.85rem;
-}
-
-.book-card {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 0.75rem;
-  padding: 1rem 1.2rem;
-  background: #fffdf9;
-  border: 1px solid var(--border);
-  border-radius: 8px;
-  transition: border-color 0.15s ease;
-}
-
-.book-card:hover {
-  border-color: var(--accent);
-}
-
-.book-card-title {
-  font-size: 1.12rem;
-  font-weight: 700;
-  color: var(--ink);
-}
-
-.book-card-meta {
-  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-  font-size: 0.85rem;
-  color: var(--ink-muted);
-  margin-top: 0.2rem;
-}
-
-.badges {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.35rem;
-  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-  font-size: 0.76rem;
-  font-weight: 600;
-}
-
-.badge {
-  padding: 0.18rem 0.5rem;
-  border-radius: 999px;
-  border: 1px solid var(--border);
-  background: var(--surface);
-  color: var(--ink-muted);
-}
-
-.badge.is-ready {
-  border-color: #c9b59d;
-  background: var(--surface-strong);
-  color: var(--accent);
-}
-
-.site-footer {
-  margin-top: 3rem;
-  padding-top: 1.25rem;
-  border-top: 1px solid var(--border);
-  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-  font-size: 0.84rem;
-  color: var(--ink-muted);
-}
-
-@media (max-width: 640px) {
-  .topbar-inner {
-    padding: 0.55rem 0.9rem;
-  }
-  .container {
-    padding: 1.5rem 0.9rem 3rem;
-  }
-  p.lang-la {
-    padding-left: 0.75rem;
-  }
-  aside.notes-block {
-    padding: 0.85rem 0.95rem;
-  }
-}
-
-@media print {
-  .topbar,
-  .chapter-nav,
-  .book-pager {
-    display: none;
-  }
-  body {
-    background: #ffffff;
-  }
-  .container {
-    max-width: none;
-    padding: 0;
-  }
-}
-`;
-}
-
-function buildToggleScript(hasSlovak, hasNotes) {
-  return `<script>
-(function () {
-  var layers = [
-    { id: 'toggle-la', cls: 'hide-la', key: 'caesar.hideLa', available: true },
-    { id: 'toggle-sk', cls: 'hide-sk', key: 'caesar.hideSk', available: ${Boolean(hasSlovak)} },
-    { id: 'toggle-notes', cls: 'hide-notes', key: 'caesar.hideNotes', available: ${Boolean(hasNotes)} }
-  ];
-
-  layers.forEach(function (layer) {
-    var checkbox = document.getElementById(layer.id);
-    if (!checkbox) return;
-
-    if (!layer.available) {
-      document.body.classList.remove(layer.cls);
-      checkbox.checked = false;
-      return;
-    }
-
-    try {
-      if (localStorage.getItem(layer.key) === '1') {
-        document.body.classList.add(layer.cls);
-        checkbox.checked = false;
-      }
-    } catch (e) {}
-
-    checkbox.addEventListener('change', function () {
-      var hidden = !checkbox.checked;
-      document.body.classList.toggle(layer.cls, hidden);
-      try {
-        localStorage.setItem(layer.key, hidden ? '1' : '0');
-      } catch (e) {}
-    });
-  });
-})();
-</script>`;
-}
-
-function buildBookHtml({ workDir, workMeta, book, prevBook, nextBook }) {
+function buildBookHtml({ workMeta, book, prevBook, nextBook, bookTemplate }) {
   const hasSlovak = book.slovak !== null;
   const hasNotes = book.notes !== null;
   const roman = toRomanLabel(book.id);
@@ -720,7 +306,7 @@ function buildBookHtml({ workDir, workMeta, book, prevBook, nextBook }) {
     .map((ch) => `<a href="#kap-${ch.index}">${escapeHtml(ch.marker)}</a>`)
     .join('\n        ');
 
-  let preambleHtml = '';
+  let bookPreamble = '';
   if (book.latin.preambleParagraphs.length > 0 || (book.slovak && book.slovak.preambleParagraphs.length > 0)) {
     const laParas = book.latin.preambleParagraphs
       .map((p) => `      <p class="lang-la">${escapeHtml(p)}</p>`)
@@ -729,19 +315,19 @@ function buildBookHtml({ workDir, workMeta, book, prevBook, nextBook }) {
       .map((p) => `      <p class="lang-sk">${escapeHtml(p)}</p>`)
       .join('\n');
 
-    preambleHtml = `
+    bookPreamble = `
     <section class="preamble" aria-label="Úvod a predhovor">
       <p class="preamble-label">Úvodný text / Predhovor</p>
 ${laParas}${skParas ? '\n' + skParas : ''}
     </section>`;
   }
 
-  let contextHtml = '';
+  let bookContext = '';
   if (book.notes && book.notes.contextParagraphs.length > 0) {
     const paras = book.notes.contextParagraphs
       .map((p) => `      <p>${renderInlineMarkdown(p)}</p>`)
       .join('\n');
-    contextHtml = `
+    bookContext = `
     <section class="book-context notes-block" aria-label="Rýchly kontext knihy">
       <h2>Rýchly kontext knihy</h2>
 ${paras}
@@ -772,6 +358,9 @@ ${laHtml}${skHtml}${notesHtml}
     })
     .join('\n\n');
 
+  const skToggle = buildToggleVars(hasSlovak, 'Slovenský preklad zatiaľ nie je k dispozícii');
+  const notesToggle = buildToggleVars(hasNotes, 'Poznámky zatiaľ nie sú k dispozícii');
+
   const prevLink = prevBook
     ? `<a href="${escapeHtml(prevBook.id)}.html">← Kniha ${escapeHtml(toRomanLabel(prevBook.id))}.</a>`
     : '<span></span>';
@@ -779,65 +368,39 @@ ${laHtml}${skHtml}${notesHtml}
     ? `<a href="${escapeHtml(nextBook.id)}.html">Kniha ${escapeHtml(toRomanLabel(nextBook.id))}. →</a>`
     : '<span></span>';
 
-  return `<!DOCTYPE html>
-<html lang="sk">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>${escapeHtml(pageTitle)}</title>
-  <link rel="stylesheet" href="../assets/style.css">
-</head>
-<body>
-  <div class="topbar">
-    <div class="topbar-inner">
-      <div class="topbar-nav">
-        <a href="../index.html">← Obsah</a>
-        <span class="topbar-book">${escapeHtml(workMeta.titleSk)} · Kniha ${escapeHtml(roman)}.</span>
-      </div>
-      <div class="layer-toggles" role="group" aria-label="Zobrazenie vrstiev textu">
-        <label class="toggle">
-          <input type="checkbox" id="toggle-la" checked>
-          <span>Latinčina</span>
-        </label>
-        <label class="toggle${hasSlovak ? '' : ' is-disabled'}"${hasSlovak ? '' : ' title="Slovenský preklad zatiaľ nie je k dispozícii"'}>
-          <input type="checkbox" id="toggle-sk"${hasSlovak ? ' checked' : ' disabled'}>
-          <span>Slovenčina</span>
-        </label>
-        <label class="toggle${hasNotes ? '' : ' is-disabled'}"${hasNotes ? '' : ' title="Poznámky zatiaľ nie sú k dispozícii"'}>
-          <input type="checkbox" id="toggle-notes"${hasNotes ? ' checked' : ' disabled'}>
-          <span>Poznámky</span>
-        </label>
-      </div>
-    </div>
-  </div>
-
-  <main class="container">
-    <header class="book-header">
-      <p class="work-kicker">${escapeHtml(workMeta.author)} · ${escapeHtml(workMeta.titleLa)}</p>
-      ${hasSlovak ? `<h1 class="lang-sk">${escapeHtml(book.slovak.title || pageTitleSk)}</h1>` : ''}
-      <h1 class="lang-la">${escapeHtml(book.latin.title || `${workMeta.titleLa} – Liber ${roman}`)}</h1>
-    </header>
-${contextHtml}${preambleHtml}
-    <nav class="chapter-nav" aria-label="Kapitoly">
-        ${chapterJumpLinks}
-    </nav>
-
-${chaptersHtml}
-
-    <nav class="book-pager" aria-label="Navigácia medzi knihami">
-      ${prevLink}
-      <a href="../index.html">Všetky knihy</a>
-      ${nextLink}
-    </nav>
-  </main>
-
-  ${buildToggleScript(hasSlovak, hasNotes)}
-</body>
-</html>
-`;
+  return renderTemplate(bookTemplate, {
+    PAGE_TITLE: escapeHtml(pageTitle),
+    WORK_TITLE_SK: escapeHtml(workMeta.titleSk),
+    BOOK_ROMAN: escapeHtml(roman),
+    TOGGLE_SK_CLASS: skToggle.cls,
+    TOGGLE_SK_TITLE_ATTR: skToggle.titleAttr,
+    TOGGLE_SK_INPUT_ATTR: skToggle.inputAttr,
+    TOGGLE_NOTES_CLASS: notesToggle.cls,
+    TOGGLE_NOTES_TITLE_ATTR: notesToggle.titleAttr,
+    TOGGLE_NOTES_INPUT_ATTR: notesToggle.inputAttr,
+    WORK_AUTHOR: escapeHtml(workMeta.author),
+    WORK_TITLE_LA: escapeHtml(workMeta.titleLa),
+    HEADER_TITLE_SK: hasSlovak
+      ? `<h1 class="lang-sk">${escapeHtml(book.slovak.title || pageTitleSk)}</h1>`
+      : '',
+    HEADER_TITLE_LA: escapeHtml(book.latin.title || `${workMeta.titleLa} – Liber ${roman}`),
+    BOOK_CONTEXT: bookContext,
+    BOOK_PREAMBLE: bookPreamble,
+    CHAPTER_JUMP_LINKS: chapterJumpLinks,
+    CHAPTERS_HTML: chaptersHtml,
+    PREV_LINK: prevLink,
+    NEXT_LINK: nextLink,
+  });
 }
 
-function buildIndexHtml(works) {
+function buildIndexHtml(works, indexTemplate) {
+  const primaryWork = works.length === 1 ? works[0].meta : null;
+  const heroKicker = primaryWork ? primaryWork.author : 'Gaius Iulius Caesar';
+  const heroTitle = primaryWork ? primaryWork.titleSk : 'Zápisky – bilingválne vydania';
+  const heroSubtitle = primaryWork
+    ? primaryWork.subtitle
+    : 'Latinské originály, slovenské preklady a podrobný poznámkový aparát';
+
   const sectionsHtml = works
     .map((work) => {
       const itemsHtml = work.books
@@ -868,10 +431,12 @@ function buildIndexHtml(works) {
         })
         .join('\n');
 
-      return `    <section aria-labelledby="work-${escapeHtml(work.dir)}">
-      <p class="work-kicker">${escapeHtml(work.meta.author)}</p>
-      <h1 id="work-${escapeHtml(work.dir)}">${escapeHtml(work.meta.titleSk)} <em>(${escapeHtml(work.meta.titleLa)})</em></h1>
-      <p class="book-subtitle">${escapeHtml(work.meta.subtitle)}</p>
+      const subtitleHtml = works.length > 1
+        ? `\n      <p class="book-subtitle">${escapeHtml(work.meta.subtitle)}</p>`
+        : '';
+
+      return `    <section class="work-section" aria-labelledby="work-${escapeHtml(work.dir)}">
+      <h2 id="work-${escapeHtml(work.dir)}">${escapeHtml(work.meta.titleSk)} <em>(${escapeHtml(work.meta.titleLa)})</em></h2>${subtitleHtml}
       <ul class="book-list">
 ${itemsHtml}
       </ul>
@@ -879,25 +444,13 @@ ${itemsHtml}
     })
     .join('\n\n');
 
-  return `<!DOCTYPE html>
-<html lang="sk">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Gaius Iulius Caesar – Zápisky o vojne v Galii (LA / SK / Poznámky)</title>
-  <link rel="stylesheet" href="assets/style.css">
-</head>
-<body>
-  <main class="container">
-${sectionsHtml}
-
-    <footer class="site-footer">
-      Statická edícia generovaná z textových podkladov projektu. Na každej knihe možno prepínať zobrazenie latinčiny, slovenského prekladu a poznámkového aparátu.
-    </footer>
-  </main>
-</body>
-</html>
-`;
+  return renderTemplate(indexTemplate, {
+    PAGE_TITLE: escapeHtml(`${heroKicker} – ${heroTitle} (LA / SK / Poznámky)`),
+    HERO_KICKER: escapeHtml(heroKicker),
+    HERO_TITLE: escapeHtml(heroTitle),
+    HERO_SUBTITLE: escapeHtml(heroSubtitle),
+    WORKS_SECTIONS: sectionsHtml,
+  });
 }
 
 function discoverWorks({ includePilot, onlyTranslated }) {
@@ -970,13 +523,14 @@ function discoverWorks({ includePilot, onlyTranslated }) {
 function main() {
   const options = parseArgs(process.argv.slice(2));
   const works = discoverWorks(options);
+  const indexTemplate = loadTemplate('index.html');
+  const bookTemplate = loadTemplate('book.html');
 
   fs.mkdirSync(DOCS_DIR, { recursive: true });
-  fs.mkdirSync(path.join(DOCS_DIR, 'assets'), { recursive: true });
-
   fs.writeFileSync(path.join(DOCS_DIR, '.nojekyll'), '', 'utf8');
-  fs.writeFileSync(path.join(DOCS_DIR, 'assets', 'style.css'), buildStylesheet(), 'utf8');
-  fs.writeFileSync(path.join(DOCS_DIR, 'index.html'), buildIndexHtml(works), 'utf8');
+
+  const copiedAssets = copyStaticAssets(ASSETS_DIR, path.join(DOCS_DIR, 'assets'));
+  fs.writeFileSync(path.join(DOCS_DIR, 'index.html'), buildIndexHtml(works, indexTemplate), 'utf8');
 
   if (!options.includePilot) {
     const stalePilotDir = path.join(DOCS_DIR, 'pilot');
@@ -991,7 +545,6 @@ function main() {
     const outWorkDir = path.join(DOCS_DIR, work.dir);
     fs.mkdirSync(outWorkDir, { recursive: true });
 
-    // Odstránenie starších vygenerovaných .html súborov v danom podadresári
     for (const existing of fs.readdirSync(outWorkDir)) {
       if (existing.endsWith('.html')) {
         fs.unlinkSync(path.join(outWorkDir, existing));
@@ -1004,11 +557,11 @@ function main() {
       const nextBook = i + 1 < work.books.length ? work.books[i + 1] : null;
 
       const html = buildBookHtml({
-        workDir: work.dir,
         workMeta: work.meta,
         book,
         prevBook,
         nextBook,
+        bookTemplate,
       });
 
       const outFile = path.join(outWorkDir, `${book.id}.html`);
@@ -1030,6 +583,7 @@ function main() {
     JSON.stringify(
       {
         outputDir: DOCS_DIR,
+        assetsCopied: copiedAssets,
         booksBuilt: summaryBooks.length,
         books: summaryBooks,
       },

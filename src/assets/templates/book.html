@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{PAGE_TITLE}}</title>
+  <link rel="stylesheet" href="../assets/style.css">
+  <script src="../assets/reader.js" defer></script>
+</head>
+<body>
+  <div class="topbar">
+    <div class="topbar-inner">
+      <div class="topbar-nav">
+        <a href="../index.html">← Obsah</a>
+        <span class="topbar-book">{{WORK_TITLE_SK}} · Kniha {{BOOK_ROMAN}}.</span>
+      </div>
+      <div class="layer-toggles" role="group" aria-label="Zobrazenie vrstiev textu">
+        <label class="toggle">
+          <input type="checkbox" id="toggle-la" checked>
+          <span>Latinčina</span>
+        </label>
+        <label class="toggle{{TOGGLE_SK_CLASS}}"{{TOGGLE_SK_TITLE_ATTR}}>
+          <input type="checkbox" id="toggle-sk"{{TOGGLE_SK_INPUT_ATTR}}>
+          <span>Slovenčina</span>
+        </label>
+        <label class="toggle{{TOGGLE_NOTES_CLASS}}"{{TOGGLE_NOTES_TITLE_ATTR}}>
+          <input type="checkbox" id="toggle-notes"{{TOGGLE_NOTES_INPUT_ATTR}}>
+          <span>Poznámky</span>
+        </label>
+      </div>
+    </div>
+  </div>
+
+  <main class="container">
+    <header class="book-header">
+      <p class="work-kicker">{{WORK_AUTHOR}} · {{WORK_TITLE_LA}}</p>
+      {{HEADER_TITLE_SK}}
+      <h1 class="lang-la">{{HEADER_TITLE_LA}}</h1>
+    </header>
+{{BOOK_CONTEXT}}{{BOOK_PREAMBLE}}
+    <nav class="chapter-nav" aria-label="Kapitoly">
+        {{CHAPTER_JUMP_LINKS}}
+    </nav>
+
+{{CHAPTERS_HTML}}
+
+    <nav class="book-pager" aria-label="Navigácia medzi knihami">
+      {{PREV_LINK}}
+      <a href="../index.html">Všetky knihy</a>
+      {{NEXT_LINK}}
+    </nav>
+  </main>
+</body>
+</html>
